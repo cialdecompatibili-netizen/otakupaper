@@ -139,3 +139,7 @@ Tutto da Desktop Commander sul PC di Mirco, con Python. Il connettore GitHub non
 - Piu' articoli insieme: `--lista file.json`, un elenco di oggetti con le stesse chiavi (titolo, slug, categoria, corpo o testo, immagine, alt, excerpt, seo_title, seo_desc, data, lang, ref): una sola generazione, poi `--pubblica` fa un solo commit.
 - Data futura: Jekyll non pubblica l'articolo finche' non arriva quella data (lo script avvisa, `sviluppa.py` lo segnala).
 - Copia del template: l'originale e' qui in `automation/nuovo_articolo.py`; se si corregge uno, allineare l'altro nel sito clonato (o viceversa).
+
+
+## ENCICLOPEDIA (otakupaper, 06/12/2026)
+Collezione `_enciclopedia/` separata dal blog: voci con campo `voce:` = categoria (Anime, Manga, Supereroi, Fumetti...). Una categoria nasce con la prima voce che la nomina. Lista: `_includes/lista-enciclopedia.html` (pillole con conteggio automatico, ordine alfabetico). Admin: gruppo Enciclopedia (`admin/js/collezioni.js`). Codice commentato con BEGIN/END e RIMOZIONE. Portata da museumshop.
