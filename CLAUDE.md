@@ -143,3 +143,5 @@ Tutto da Desktop Commander sul PC di Mirco, con Python. Il connettore GitHub non
 
 ## ENCICLOPEDIA (otakupaper, 06/12/2026)
 Collezione `_enciclopedia/` separata dal blog: voci con campo `voce:` = categoria (Anime, Manga, Supereroi, Fumetti...). Una categoria nasce con la prima voce che la nomina. Lista: `_includes/lista-enciclopedia.html` (pillole con conteggio automatico, ordine alfabetico). Admin: gruppo Enciclopedia (`admin/js/collezioni.js`). Codice commentato con BEGIN/END e RIMOZIONE. Portata da museumshop.
+
+**Aggiornamento 06/12/2026**: l'Enciclopedia e' divisa in `_persone/` (/persone/) e `_opere/` (/opere/), stessa include parametrica `lista-enciclopedia.html` (coll, titolo, desc); `/enciclopedia/` e' solo la landing. Admin: stesso gruppo, due voci.

@@ -1,6 +1,6 @@
 {%- comment -%}
 Elenco voci dell'Enciclopedia, stesso aspetto grafico del blog (immagine, titolo, estratto, data)
-ma separato dal blog vero: legge site.enciclopedia invece di site.posts.
+ma separato dal blog vero: legge site[include.coll] invece di site.posts.
 Uso: {% include lista-enciclopedia.html %} nella pagina _pages/enciclopedia.md
 {%- endcomment -%}
 {%- assign L = page.lang | default: "it" -%}
@@ -17,8 +17,10 @@ Uso: {% include lista-enciclopedia.html %} nella pagina _pages/enciclopedia.md
   {%- assign t_empty = "Qui non ci sono ancora voci." -%}
   {%- assign mesi = "gennaio,febbraio,marzo,aprile,maggio,giugno,luglio,agosto,settembre,ottobre,novembre,dicembre" | split: "," -%}
 {%- endif -%}
-{%- assign voci_l = site.enciclopedia | where: "lang", page.lang -%}
-{%- if page.lang == nil -%}{%- assign voci_l = site.enciclopedia | where_exp: "v", "v.lang == nil" -%}{%- endif -%}
+{%- comment -%} PARAMETRI: coll = collezione (persone/opere), titolo = H1, desc = descrizione. {%- endcomment -%}
+{%- assign t_desc = include.desc | default: t_desc -%}
+{%- assign voci_l = site[include.coll] | where: "lang", page.lang -%}
+{%- if page.lang == nil -%}{%- assign voci_l = site[include.coll] | where_exp: "v", "v.lang == nil" -%}{%- endif -%}
 {%- comment -%} ORDINE: alfabetico per titolo (le voci sono un'enciclopedia, non un diario). RIMOZIONE: cancellare la riga sort. {%- endcomment -%}
 {%- assign voci_l = voci_l | sort: "title" -%}
 {%- comment -%} FILTRO PER VOCE: elenco delle voci (categorie) presenti, per le pillole. Se ce n'e' una sola le pillole non compaiono. {%- endcomment -%}
@@ -63,7 +65,7 @@ Uso: {% include lista-enciclopedia.html %} nella pagina _pages/enciclopedia.md
 
 <div class="cl">
   <header class="cl-head">
-    <h1 class="cl-h1">Enciclopedia</h1>
+    <h1 class="cl-h1">{{ include.titolo | default: "Enciclopedia" }}</h1>
     <p class="cl-desc">{{ t_desc }}</p>
     <span class="cl-count">{{ n }} {% if n == 1 %}{{ t_one }}{% else %}{{ t_many }}{% endif %}</span>
   </header>

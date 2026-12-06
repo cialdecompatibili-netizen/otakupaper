@@ -2,7 +2,7 @@
 layout: single
 title: "Spider-Man"
 date: 2026-12-06
-permalink: /enciclopedia/spider-man/
+permalink: /opere/spider-man/
 lang: it
 voce: Supereroi
 ---

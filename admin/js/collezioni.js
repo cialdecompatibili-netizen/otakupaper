@@ -10,9 +10,10 @@ const C={
   servizi:{dir:'_servizi',nome:'Servizio',plur:'Servizi',icon:'🛠',ord:'ordine',ordLabel:'Ordine (1 = primo)'},
   progetti:{dir:'_progetti',nome:'Progetto',plur:'Progetti',icon:'🏗',ord:'importance',ordLabel:'Importanza (1 = primo)'},
   // ENCICLOPEDIA: cartella _enciclopedia/ (collection in _config.yml). `ord` e' facoltativo: vuoto = ordine alfabetico nell'elenco admin e nel sito.
-  enciclopedia:{dir:'_enciclopedia',nome:'Voce',plur:'Enciclopedia',icon:'📚',ord:'ordine',ordLabel:'Ordine (facoltativo, vuoto = alfabetico)',voce:true,gruppo:'Enciclopedia'}
+  persone:{dir:'_persone',nome:'Persona',plur:'Persone',icon:'👤',ord:'ordine',ordLabel:'Ordine (facoltativo, vuoto = alfabetico)',voce:true,gruppo:'Enciclopedia'},
+  opere:{dir:'_opere',nome:'Opera',plur:'Opere',icon:'📚',ord:'ordine',ordLabel:'Ordine (facoltativo, vuoto = alfabetico)',voce:true,gruppo:'Enciclopedia'}
 };
-const st={servizi:{path:null},progetti:{path:null},enciclopedia:{path:null}}; // ENCICLOPEDIA: stato dell'editor
+const st={servizi:{path:null},progetti:{path:null},persone:{path:null},opere:{path:null}}; // ENCICLOPEDIA: stato dell'editor
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/\\/g,'\\\\').replace(/"/g,'\\"');
 const slug=t=>t.toLowerCase().replace(/[àáâ]/g,'a').replace(/[èéê]/g,'e').replace(/[ìí]/g,'i').replace(/[òó]/g,'o').replace(/[ùú]/g,'u').replace(/[^a-z0-9\s-]/g,'').trim().replace(/\s+/g,'-');

@@ -1,8 +1,8 @@
 ---
 layout: single
-title: "Osamu Tezuka"
+title: "Akira Toriyama"
 date: 2026-12-06
-permalink: /enciclopedia/osamu-tezuka/
+permalink: /persone/akira-toriyama/
 lang: it
 voce: Manga
 ---

@@ -12,8 +12,10 @@ main:
     url: /
   - title: "Blog"
     url: /blog/
-  - title: "Enciclopedia"
-    url: /enciclopedia/
+  - title: "Persone"
+    url: /persone/
+  - title: "Opere"
+    url: /opere/
   - title: "Chi siamo"
     url: /chi-siamo/
   - title: "Contatti"

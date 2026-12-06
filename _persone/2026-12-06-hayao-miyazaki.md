@@ -1,8 +1,8 @@
 ---
 layout: single
-title: "Satoshi Kon"
+title: "Hayao Miyazaki"
 date: 2026-12-06
-permalink: /enciclopedia/satoshi-kon/
+permalink: /persone/hayao-miyazaki/
 lang: it
 voce: Anime
 ---
