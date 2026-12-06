@@ -10,14 +10,10 @@
 main:
   - title: "Home"
     url: /
-  - title: "Servizi"
-    url: /servizi/
   - title: "Blog"
     url: /blog/
   - title: "Enciclopedia"
     url: /enciclopedia/
-  - title: "Shop"
-    url: /negozio/
   - title: "Chi siamo"
     url: /chi-siamo/
   - title: "Contatti"
